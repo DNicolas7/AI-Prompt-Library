@@ -1,20 +1,25 @@
-### Fichier : `templates/03_concept_precision.md`
-*(À utiliser pour comprendre un cours ou une théorie)*
+### Fichier : `templates/content_creation.md`
+*Description : À utiliser pour rédiger des rapports ou des présentations (Correction : j'ai remis le vrai template ici).*
 
 ```markdown
-# 🧠 DEMANDE DE PRÉCISION
+# 📝 CRÉATION DE CONTENU
 
-## LE CONCEPT FLOU
-Sujet : **[Nom du concept, ex: Polymorphisme]**
+## TYPE DE DOCUMENT
+**Format :** [ex: Présentation PowerPoint / Rapport PDF / Markdown]
+**Public cible :** [ex: Jury technique / Professeur / Client]
+**Ton :** [ex: Professionnel, Académique, Synthétique]
 
-## MA COMPRÉHENSION ACTUELLE
-[Explique ce que tu as compris avec tes mots]
-*(Corrige-moi si je me trompe)*
+## LE SUJET
+[Titre ou Thème principal]
 
-## MA QUESTION SPÉCIFIQUE
-[Ta question précise, ex: Quelle différence avec l'héritage simple ?]
+## LES DONNÉES BRUTES (INPUT)
+Utilise ces informations pour construire le contenu :
+* [Point clé 1]
+* [Point clé 2]
+* [Résultats obtenus / Chiffres]
 
-## FORMAT DE RÉPONSE SOUHAITÉ
-Explique-moi cela avec :
-1.  Une analogie simple (non technique).
-2.  Un exemple de code minimaliste pour illustrer.
+## STRUCTURE ATTENDUE
+Génère [Le plan détaillé / Le texte des slides / L'intro] en suivant cette structure :
+1.  Introduction
+2.  Développement technique
+3.  Conclusion
